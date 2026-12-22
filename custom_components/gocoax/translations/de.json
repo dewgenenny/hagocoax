@@ -1,0 +1,20 @@
+{
+  "title": "GoCoax",
+  "config": {
+    "step": {
+      "user": {
+        "title": "GoCoax einrichten",
+        "description": "Gib die Daten deines GoCoax-MoCA-Adapters ein.",
+        "data": {
+          "host": "Host (IP-Adresse oder Hostname)",
+          "username": "Benutzername",
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. Prüfe die Zugangsdaten oder das Gerät.",
+      "unknown": "Ein unbekannter Fehler ist aufgetreten."
+    }
+  }
+}
